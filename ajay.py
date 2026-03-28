@@ -4,3 +4,4 @@ b = int(input("Enter second number: "))
 
 sum = a + b
 print("Sum is:", sum)
+print("git revert")
